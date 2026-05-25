@@ -1,0 +1,141 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Carbon;
+use Illuminate\Support\Facades\DB;
+
+class SaudaItemsTableSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        DB::table('sauda_items')->truncate();
+        DB::table('sauda_items')->insert([
+            [
+                'id' => 1,
+                'sauda_id' => 1,
+                'item_id' => 1,
+                'size_id' => 1,
+                'group' => 'FSR',
+                'quantity' => 20.000,
+                'basic_price' => 39311.00,
+                'rate' => 6000.00,
+                'price_mt' => 45611.00,
+                'length' => '20',
+                'sauda_item_payment_type' => 'Next Day',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 45611.00,
+                'total_price' => 906220.00,
+                'remark_item' => null,
+                'created_at' => Carbon::parse('2025-08-06 18:32:58'),
+                'updated_at' => Carbon::parse('2025-08-06 18:32:58'),
+            ],
+            [
+                'id' => 2,
+                'sauda_id' => 1,
+                'item_id' => 2,
+                'size_id' => 94,
+                'group' => 'FSR',
+                'quantity' => 20.000,
+                'basic_price' => 39311.00,
+                'rate' => 6000.00,
+                'price_mt' => 45611.00,
+                'length' => '20',
+                'sauda_item_payment_type' => 'Advanced',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 45611.00,
+                'total_price' => 906220.00,
+                'remark_item' => null,
+                'created_at' => Carbon::parse('2025-08-06 18:32:58'),
+                'updated_at' => Carbon::parse('2025-08-06 18:32:58'),
+            ],
+            [
+                'id' => 3,
+                'sauda_id' => 2,
+                'item_id' => 4,
+                'size_id' => 104,
+                'group' => 'Light Channel',
+                'quantity' => 34.000,
+                'basic_price' => 3851143.00,
+                'rate' => 7000.00,
+                'price_mt' => 3858143.00,
+                'length' => '20',
+                'sauda_item_payment_type' => 'Advanced',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 3858143.00,
+                'total_price' => 131176862.00,
+                'remark_item' => '43',
+                'created_at' => Carbon::parse('2025-08-06 18:33:51'),
+                'updated_at' => Carbon::parse('2025-08-06 18:33:51'),
+            ],
+            [
+                'id' => 4,
+                'sauda_id' => 2,
+                'item_id' => 2,
+                'size_id' => 96,
+                'group' => 'FSR',
+                'quantity' => 34.000,
+                'basic_price' => 39311.00,
+                'rate' => 6000.00,
+                'price_mt' => 45611.00,
+                'length' => '20',
+                'sauda_item_payment_type' => 'Advanced',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 45611.00,
+                'total_price' => 1540574.00,
+                'remark_item' => null,
+                'created_at' => Carbon::parse('2025-08-06 18:33:51'),
+                'updated_at' => Carbon::parse('2025-08-06 18:33:51'),
+            ],
+            [
+                'id' => 5,
+                'sauda_id' => 3,
+                'item_id' => 2,
+                'size_id' => 95,
+                'group' => 'FSR',
+                'quantity' => 434.000,
+                'basic_price' => 39311.00,
+                'rate' => 6000.00,
+                'price_mt' => 45611.00,
+                'length' => '20',
+                'sauda_item_payment_type' => 'Advanced',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 45611.00,
+                'total_price' => 19664974.00,
+                'remark_item' => null,
+                'created_at' => Carbon::parse('2025-08-06 18:34:50'),
+                'updated_at' => Carbon::parse('2025-08-06 18:34:50'),
+            ],
+            [
+                'id' => 6,
+                'sauda_id' => 3,
+                'item_id' => 4,
+                'size_id' => 104,
+                'group' => 'Light Channel',
+                'quantity' => 0.000,
+                'basic_price' => 38511.00,
+                'rate' => 7000.00,
+                'price_mt' => 45511.00,
+                'length' => '43',
+                'sauda_item_payment_type' => 'Onloading',
+                'sauda_item_other_payment_type' => null,
+                'status' => 'Pending',
+                'negotiated_price' => 45511.00,
+                'total_price' => 0.00,
+                'remark_item' => null,
+                'created_at' => Carbon::parse('2025-08-06 18:34:50'),
+                'updated_at' => Carbon::parse('2025-08-06 18:34:50'),
+            ],
+        ]);
+    }
+}
